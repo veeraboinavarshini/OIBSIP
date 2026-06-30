@@ -1,77 +1,103 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-<title>My Landing Page</title>
+    <title>My Landing Page</title>
 
-<style>
-body{
-    margin:0;
-    font-family:Arial, sans-serif;
-}
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
 
-header{
-    background-color:darkblue;
-    color:white;
-    text-align:center;
-    padding:20px;
-}
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
 
-.hero{
-    background-color:lightblue;
-    text-align:center;
-    padding:100px 20px;
-}
+        .hero {
+            background-color: lightblue;
+            text-align: center;
+            padding: 100px 20px;
+        }
 
-button{
-    background-color:blue;
-    color:white;
-    padding:12px 25px;
-    border:none;
-    border-radius:5px;
-    font-size:16px;
-}
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
 
-.about{
-    text-align:center;
-    padding:40px;
-}
-</style>
+        button:hover {
+            background-color: darkblue;
+        }
+
+        .about {
+            text-align: center;
+            padding: 40px;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
 
 </head>
 
 <body>
 
-<header>
-    <h1>Varshini's Landing Page</h1>
-</header>
+    <header>
+        <h1>Welcome to My Landing Page</h1>
+    </header>
 
-<section class="hero">
-    <h2>Welcome to My Website</h2>
-    <p>Hello! This is my first internship project.</p>
-    <button>Get Started</button>
-</section>
+    <section class="hero">
+        <h2>Explore a Simple and Responsive Web Experience</h2>
 
-<section class="about">
-    <h2>About Me</h2>
-    <p>I am Varshini, a Computer Science student passionate about learning web development and building creative projects.</p>
-</section>
-</section>
+        <p>
+            Explore a simple, responsive, and user-friendly landing page built using HTML and CSS.
+        </p>
 
-<section class="about">
-    <h2>My Skills</h2>
-    <p>HTML, CSS, Python, Problem Solving</p>
-</section>
+        <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'});">
+            Get Started
+        </button>
+    </section>
 
-<section class="about">
-    <h2>Contact Me</h2>
-    <p>Email: veeraboinavarshini7@gmail.com</p>
-</section>
+    <section class="about" id="about">
+        <h2>About Me</h2>
 
-<footer style="background-color:darkblue; color:white; text-align:center; padding:15px;">
-    <p>© 2026 Varshini. All Rights Reserved.</p>
-</footer>
+        <p>
+            I am Varshini, an Artificial Intelligence and Machine Learning (AIML) student with a passion for web development and building creative projects.
+        </p>
+    </section>
+
+    <section class="about">
+        <h2>My Skills</h2>
+
+        <p>
+            HTML, CSS, Python, Problem Solving
+        </p>
+    </section>
+
+    <section class="about">
+        <h2>Contact Me</h2>
+
+        <p>
+            Email: veeraboinavarshini7@gmail.com
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Varshini. All Rights Reserved.</p>
+    </footer>
 
 </body>
+
 </html>
-</body>
-</html> 
